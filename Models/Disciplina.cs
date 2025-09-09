@@ -1,0 +1,14 @@
+﻿namespace WebLPBCC.Models
+{
+    public class Disciplina
+    {
+        public int Id { get; set; }
+        public string Nome { get; set; } = string.Empty;
+        public int CursoId { get; set; }
+        public Curso Curso { get; set; }
+        public int ProfessorId { get; set; }
+        public Pofessor Professor { get; set; }
+        public List<Matricula> Matriculas { get; set; }
+
+    }
+}
